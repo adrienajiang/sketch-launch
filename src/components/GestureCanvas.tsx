@@ -77,8 +77,10 @@ export function GestureCanvas({ onComplete, onDrawing }: Props) {
       style={styles.canvas}
       accessibilityLabel="Gesture drawing area. Draw one continuous stroke with one finger."
       onLayout={({ nativeEvent: { layout } }) => {
-        // Layout tells us the actual drawable size. Resizing invalidates old points.
-        if (size.current.width && (size.current.width !== layout.width || size.current.height !== layout.height)) cancel();
+        // Startup can resize an empty canvas. Only report an interruption when
+        // there are captured points whose coordinates the resize would invalidate.
+        const resized = size.current.width !== layout.width || size.current.height !== layout.height;
+        if (resized && points.current.length > 0) cancel();
         size.current = { width: layout.width, height: layout.height };
       }}
       // Claim a touch that starts here, unless a stroke is already complete.
