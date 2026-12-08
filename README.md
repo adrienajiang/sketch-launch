@@ -103,7 +103,7 @@ sketch-launch/
 | `GestureCanvas.tsx` | Records and draws a one-finger stroke. |
 | `ui.tsx` | Shared page layout, buttons, icons, colors and styles. |
 
-### Library modules: `src/lib/`
+### Library Modules: `src/lib/`
 
 | File | Purpose |
 | --- | --- |
