@@ -3,11 +3,21 @@
 Sketch Launch opens apps and websites from gestures you draw with one finger. Teach it a gestures for a destination then draw that gesture on the canvas to open it.
 
 ## Features
-1. Draw to Launch: Draw a saved gesture on the canvas in one stroke and Sketch Launch opens its destination.
-2. Custom Gestures: Choose your gesture. Draw a shape three times to save it. Samples that do not match each other or look too much like another saved shortcut are rejected with an explanation. 
-3. Choose Destination: Pick a preset app (e.g., Spotify, YouTube, TikTok), enter your own link or run a shortcut from the Apple Shortcuts app.
-4. Manage Shortcuts: Search, edit, rename, redraw, open or delete shortcuts.
-5. Manuals: Every screen has a help button with instructions.
+
+### Draw to Launch
+Draw a saved gesture on the canvas in one stroke and Sketch Launch opens its destination.
+
+### Custom Gestures
+Choose your gesture. Draw a shape three times to save it. Samples that do not match each other or look too much like another saved shortcut are rejected with an explanation. 
+
+### Choose Destination
+Pick a preset app (e.g., Spotify, YouTube, TikTok), enter your own link or run a shortcut from the Apple Shortcuts app.
+
+### Manage Shortcuts
+Search, edit, rename, redraw, open or delete shortcuts.
+
+### Manuals
+Every screen has a help button with instructions.
 
 ## Setup and Installation
 
