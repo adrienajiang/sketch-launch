@@ -1,16 +1,10 @@
-// Types describe captured data!
-// One point is one recorded finger position measured from the canvas's top left.
+// One recorded finger position, in pixels from the canvas's top-left corner.
 export type GesturePoint = {
   x: number;
   y: number;
-  // Milliseconds since the beginning of the stroke.
-  timestamp: number;
 };
 
-// Stroke is the ordered sequence from finger down to finger up.
-// Note canvas dimensions so future recognition can normalize different sizes.
+// Every point recorded from finger down to finger up.
 export type GestureStroke = {
   points: GesturePoint[];
-  width: number;
-  height: number;
 };
